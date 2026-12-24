@@ -1,6 +1,25 @@
 # YYC³ MovAISys - 智能浮窗系统
 
-![YYC³ Logo](https://github.com/YYC-Cube/yyc3-MovAISys/raw/main/public/yyc3-article-cover-05.png)
+<p align="center">
+  <img src="public/yyc3-family.png" alt="YYC³ Family" width="100%" />
+</p>
+<!-- yyc3:standard-badges -->
+<p align="center">
+  <a href="https://github.com/YYC-Cube/YYC3-MovAISys/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-MovAISys/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-MovAISys/actions/workflows/deploy-pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-MovAISys/deploy-pages.yml?branch=main&style=flat-square&label=Pages" alt="Pages"></a>
+  <a href="https://movaisys.yyc3.top"><img src="https://img.shields.io/badge/site-movaisys.yyc3.top-00d4ff?style=flat-square&logo=githubpages&logoColor=white" alt="Live Site"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-MovAISys"><img src="https://img.shields.io/github/last-commit/YYC-Cube/YYC3-MovAISys?style=flat-square" alt="Last Commit"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-MovAISys"><img src="https://img.shields.io/github/languages/top/YYC-Cube/YYC3-MovAISys?style=flat-square" alt="Top Language"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-MovAISys"><img src="https://img.shields.io/github/repo-size/YYC-Cube/YYC3-MovAISys?style=flat-square" alt="Repo Size"></a>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Bun-f9f1e0?style=flat-square&logo=bun&logoColor=white" alt="Bun">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest">
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributions-welcome-orange?style=flat-square" alt="Contributing"></a>
+  <a href="CODE_OF_CONDUCT.md"><img src="https://img.shields.io/badge/code_of_conduct-v2.1-red?style=flat-square" alt="Code of Conduct"></a>
+  <a href="SECURITY.md"><img src="https://img.shields.io/badge/security-policy-blueviolet?style=flat-square" alt="Security"></a>
+</p>
+
 
 [![Version](https://img.shields.io/badge/version-v0.1.0-blue.svg)](https://github.com/YYC-Cube/yyc3-MovAISys)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/YYC-Cube/yyc3-MovAISys/blob/main/LICENSE)
@@ -480,3 +499,41 @@ await engine.shutdown();
 ---
 
 **YYC³ MovAISys** - 重新定义AI交互体验 🚀
+
+<!-- yyc3:architecture -->
+## 🧭 图标可视化架构
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  🧩 入口与交互层    src/index.ts · src/widget · 可拖拽 AI 浮窗   │
+├──────────────────────────────────────────────────────────────┤
+│  🧠 智能核心层      core/agents · analytics · workflows        │
+├──────────────────────────────────────────────────────────────┤
+│  🔌 适配与能力层    core/adapters（模型/协议） · core/ui         │
+├──────────────────────────────────────────────────────────────┤
+│  🛠️ 工程与交付层    Bun 构建 · Vitest · GitHub Actions · Pages  │
+└──────────────────────────────────────────────────────────────┘
+```
+
+- **入口**：`src/index.ts`（Library 入口）与 `src/widget/IntelligentAIWidget.tsx`（可拖拽浮窗）。
+- **核心**：`core/agents`、`core/adapters`、`core/analytics`、`core/workflows`、`core/ui`。
+- **交付**：`bun run build` 输出 `dist/`；`deploy-pages.yml` 发布 `site/` 门户。
+
+<!-- yyc3:dev-docs -->
+## 📚 开发文档
+
+| 文档 | 说明 |
+| --- | --- |
+| [00-项目现状审核报告](docs/yyc3-top-20261224/00-项目现状审核报告.md) | 基线、文档/CI/安全现状审核 |
+| [01-任务规划与节点目标](docs/yyc3-top-20261224/01-任务规划与节点目标.md) | 目标、节点与验收标准 |
+| [02-执行日志与进度跟踪](docs/yyc3-top-20261224/02-执行日志与进度跟踪.md) | 实施记录与验证证据 |
+| [03-总结文档与状态同步](docs/yyc3-top-20261224/03-总结文档与状态同步.md) | 交付总结、残留与交接 |
+
+社区规范：[贡献指南](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [安全政策](SECURITY.md) · [许可证](LICENSE)
+
+---
+
+> ***YanYuCloudCube***
+> *言启象限 | 语枢未来*
+> *Words Initiate Quadrants, Language Serves as Core for Future*
+> *万象归元于云枢 | 深栈智启新纪元*
