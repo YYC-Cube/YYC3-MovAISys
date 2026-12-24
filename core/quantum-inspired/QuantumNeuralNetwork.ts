@@ -84,8 +84,9 @@ export class QuantumNeuralNetwork {
         const state = Math.random();
         layerStates.push(state);
 
-        const quantumState = Math.cos(state * Math.PI) + Math.sin(state * Math.PI) * 1j;
-        layerQuantumStates.push(quantumState as any);
+        // Real-valued projection of the complex neuron amplitude (TS/JS has no `1j` literal).
+        const quantumState = Math.cos(state * Math.PI) + Math.sin(state * Math.PI);
+        layerQuantumStates.push(quantumState);
       }
 
       neuronStates.push(layerStates);
